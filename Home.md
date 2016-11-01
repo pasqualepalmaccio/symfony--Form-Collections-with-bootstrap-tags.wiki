@@ -8,7 +8,4 @@ Creo l'input per l'inserimento dei tags
 
 Inserisco l'elenco in cui prototype caricherà i campi della form collection. 
 
-                `    <ul`
-                            `style="display: none"`
-                            `class="tags"`
-                            `data-prototype="{{ form_widget(form.tags.vars.prototype.tag)|e('html_attr') }}"></ul>`
+                `    <ul style="display: none" class="tags" data-prototype="{{ form_widget(form.tags.vars.prototype.tag)|e('html_attr') }}"></ul>`
