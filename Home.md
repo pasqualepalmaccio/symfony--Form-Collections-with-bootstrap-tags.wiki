@@ -11,8 +11,10 @@ Inserisco l'elenco in cui prototype caricherà i campi della form collection (na
 `<ul style="display: none" class="tags" data-prototype="{{ form_widget(form.tags.vars.prototype.tag)|e('html_attr') }}"></ul>`
 
 Creo le funzioni JS per la manipolazione degli input
-var $collectionHolder;
-                    var $adder = $('.itags');
+
+
+`var $collectionHolder;`
+                    `var $adder = $('.itags');`
 
                     jQuery(document).ready(function () {
                         // Get the ul that holds the collection of tags
