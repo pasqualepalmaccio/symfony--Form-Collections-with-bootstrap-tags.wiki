@@ -22,7 +22,7 @@ Creo le funzioni JS per la manipolazione degli input
 
 
                         $collectionHolder.data('index', $collectionHolder.find(':input').length);
-
+                       //Evento Bootstrap Tags
                         $adder.on('beforeItemAdd', function (e) {
 
                             addTagForm($collectionHolder, e.item);
@@ -40,7 +40,7 @@ Creo le funzioni JS per la manipolazione degli input
                         var index = $collectionHolder.data('index');
 
                         var newForm = prototype.replace(/__name__/g, index);
-
+                        //aggiungo il value all'input
                         newForm = newForm.replace('<input', '<input value="' + item + '"');
 
                         $collectionHolder.data('index', index + 1);
